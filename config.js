@@ -20,6 +20,6 @@ window.INVITACION = {
   nombre: 'Johanys Igualá',
   fechaTexto: 'Viernes 15 de enero de 2027',
   hora: '8:00 p. m.',
-  // Google Apps Script (/exec). Vacío: confirmaciones y canciones llegan por WhatsApp.
-  scriptUrl: ''
+  // Google Apps Script (/exec) que guarda confirmaciones y canciones
+  scriptUrl: 'https://script.google.com/macros/s/AKfycbytA8aNw071FJwQlJiLnQqAoXinCwJ0VoTlxo_3HZ7waLiosECAYkvnS97Ooans1MdG/exec'
 };
